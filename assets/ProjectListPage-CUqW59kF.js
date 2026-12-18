@@ -1,4 +1,4 @@
-import{d as t,m as x,j as e,i as d,k as p,H as c,C as m,G as f,B as g,v as h,p as l,T as v,P as b,g as j}from"./profile-ChC8kStX.js";const w=t.main`
+import{d as t,m as x,j as e,i as d,k as p,H as c,C as m,G as f,B as g,v as h,p as l,T as v,P as b,g as j}from"./profile-CbUyGsUE.js";const w=t.main`
   padding: 150px 24px 100px;
 
   @media (max-width: 768px) {
