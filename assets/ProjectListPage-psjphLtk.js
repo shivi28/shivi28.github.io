@@ -1,13 +1,13 @@
-import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P as g,g as f,B as h,s as v,p as s,v as j,r as b}from"./profile-B60bC_Xc.js";const u=t.main`
+import{d as t,m as x,j as e,i as d,k as p,H as c,C as m,G as f,B as g,v as h,p as l,T as v,P as b,g as j}from"./profile-ChC8kStX.js";const w=t.main`
   padding: 150px 24px 100px;
 
   @media (max-width: 768px) {
     padding: 120px 16px 80px;
   }
-`,w=t(o.div)`
+`,y=t(x.div)`
   margin-bottom: 64px;
   max-width: 760px;
-`,y=t.a`
+`,u=t.a`
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -38,13 +38,13 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
   font-size: 1.15rem;
   line-height: 1.7;
   color: var(--text-muted);
-`,S=t.div`
+`,P=t.div`
   display: flex;
   flex-direction: column;
   gap: 28px;
-`,B=t.article`
+`,S=t.article`
   display: flex;
-  flex-direction: ${({$reverse:a})=>a?"row-reverse":"row"};
+  flex-direction: ${({$reverse:i})=>i?"row-reverse":"row"};
   align-items: center;
   transform-style: preserve-3d;
 
@@ -52,7 +52,7 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
     flex-direction: column;
     align-items: stretch;
   }
-`,P=t.div`
+`,T=t.div`
   position: relative;
   flex: 0 0 52%;
   aspect-ratio: 16 / 9;
@@ -67,7 +67,7 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
     flex: none;
     margin: 12px;
   }
-`,T=t.div`
+`,B=t.div`
   flex: 1;
   padding: 28px 32px;
   transform-style: preserve-3d;
@@ -75,27 +75,27 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
   @media (max-width: 860px) {
     padding: 10px 24px 26px;
   }
-`,I=t.div`
+`,C=t.div`
   font-family: var(--font-mono);
   font-size: 0.8rem;
   letter-spacing: 0.12em;
   color: var(--accent);
   margin-bottom: 10px;
-`,C=t.h2`
+`,Z=t.h2`
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   margin-bottom: 14px;
   transform: translateZ(40px);
-`,E=t.p`
+`,G=t.p`
   color: var(--text-muted);
   line-height: 1.75;
   margin-bottom: 22px;
-`,Z=t.div`
+`,H=t.div`
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 24px;
   transform: translateZ(25px);
-`,G=t.div`
+`,I=t.div`
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
@@ -115,7 +115,7 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
       color: #0b0b12;
     }
   }
-`,H=t.div`
+`,O=t.div`
   margin-top: 80px;
   text-align: center;
 
@@ -125,4 +125,15 @@ import{d as t,m as o,j as e,i as l,k as d,H as x,C as c,G as p,q as r,T as m,P a
     font-weight: 500;
     margin-bottom: 24px;
   }
-`,R=()=>e.jsxs("div",{className:"app-container",children:[e.jsx(l,{}),e.jsx(d,{}),e.jsx(x,{base:"/",activePage:"projects"}),e.jsx(u,{children:e.jsxs(c,{children:[e.jsxs(w,{initial:{opacity:0,y:30},animate:{opacity:1,y:0},transition:{duration:.6,ease:"easeOut"},children:[e.jsx(y,{href:"/",children:"← Back to home"}),e.jsxs(k,{children:["All ",e.jsx(p,{children:"projects"}),e.jsxs(L,{children:["(",String(r.length).padStart(2,"0"),")"]})]}),e.jsx(z,{children:"AI products, agents, hackathon wins and full-stack platforms I've designed and built."})]}),e.jsx(S,{children:r.map((a,i)=>e.jsx(m,{max:4,viewport:{once:!0},children:e.jsxs(B,{$reverse:i%2===1,children:[e.jsx(P,{children:e.jsx(g,{images:a.images||[a.image],title:a.title})}),e.jsxs(T,{children:[e.jsx(I,{children:String(i+1).padStart(2,"0")}),e.jsx(C,{children:a.title}),e.jsx(E,{children:a.description}),e.jsx(Z,{children:a.tags.map(n=>e.jsx(f,{children:n},n))}),(a.liveLink||a.codeLink)&&e.jsxs(G,{children:[a.liveLink&&e.jsx("a",{href:a.liveLink,target:"_blank",rel:"noopener noreferrer",children:"Live ↗"}),a.codeLink&&e.jsx("a",{href:a.codeLink,target:"_blank",rel:"noopener noreferrer",children:"Code ↗"})]})]})]})},a.id||i))}),e.jsxs(H,{children:[e.jsx("p",{children:"Have something in mind?"}),e.jsx(h,{href:"/#contact",children:"Let's build it together →"})]})]})}),e.jsx(v,{name:s.title,socialLinks:s.socialLinks,base:"/"})]});j.createRoot(document.getElementById("root")).render(e.jsx(b.StrictMode,{children:e.jsx(R,{})}));
+`,R=t.a`
+  display: inline-flex;
+  margin-top: 22px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--accent);
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateX(4px);
+  }
+`,_=({items:i})=>e.jsx(P,{children:i.map((a,n)=>e.jsx(v,{max:4,viewport:{once:!0},children:e.jsxs(S,{$reverse:n%2===1,children:[e.jsx(T,{children:e.jsx(b,{images:a.images||[a.image],title:a.title})}),e.jsxs(B,{children:[e.jsx(C,{children:String(n+1).padStart(2,"0")}),e.jsx(Z,{children:a.title}),e.jsx(G,{children:a.description}),e.jsx(H,{children:a.tags.map(r=>e.jsx(j,{children:r},r))}),(a.liveLink||a.codeLink)&&e.jsxs(I,{children:[a.liveLink&&e.jsx("a",{href:a.liveLink,target:"_blank",rel:"noopener noreferrer",children:"Live ↗"}),a.codeLink&&e.jsx("a",{href:a.codeLink,target:"_blank",rel:"noopener noreferrer",children:"Code ↗"})]})]})]})},a.id||n))}),D=({activePage:i,lead:a,accent:n,subtitle:r,items:o,crossLink:s})=>e.jsxs("div",{className:"app-container",children:[e.jsx(d,{}),e.jsx(p,{}),e.jsx(c,{base:"/",activePage:i}),e.jsx(w,{children:e.jsxs(m,{children:[e.jsxs(y,{initial:{opacity:0,y:30},animate:{opacity:1,y:0},transition:{duration:.6,ease:"easeOut"},children:[e.jsx(u,{href:"/",children:"← Back to home"}),e.jsxs(k,{children:[a," ",e.jsx(f,{children:n}),e.jsxs(L,{children:["(",String(o.length).padStart(2,"0"),")"]})]}),e.jsx(z,{children:r}),s&&e.jsx(R,{href:s.href,children:s.label})]}),e.jsx(_,{items:o}),e.jsxs(O,{children:[e.jsx("p",{children:"Have something in mind?"}),e.jsx(g,{href:"/#contact",children:"Let's build it together →"})]})]})}),e.jsx(h,{name:l.title,socialLinks:l.socialLinks,base:"/"})]});export{D as P};
